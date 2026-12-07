@@ -1,4 +1,5 @@
-pandas>=2.0
-numpy>=1.24
-ipykernel>=6.25
-dvc>=3.0
+dvc==3.67.1
+ipykernel==6.31.0
+matplotlib==3.9.4
+numpy==2.0.2
+pandas==2.3.3
